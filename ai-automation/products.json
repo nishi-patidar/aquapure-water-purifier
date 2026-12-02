@@ -1,0 +1,937 @@
+[
+  {
+    "id": "1",
+    "name": "Kent Grand Star RO Water Purifier",
+    "brand": "Kent",
+    "category": "RO Water Purifier",
+    "price": 18500,
+    "dealerPrice": 13320,
+    "features": [
+      "RO+UV+UF+TDS Control",
+      "9L storage tank",
+      "Zero Water Wastage",
+      "In-tank UV disinfection",
+      "Fully automatic"
+    ],
+    "warranty": "1 year + 3 years free service",
+    "imageUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/42/BELE_Water_Purifier.jpg/960px-BELE_Water_Purifier.jpg"
+  },
+  {
+    "id": "2",
+    "name": "Aquaguard Enhance RO+UV+MTDS",
+    "brand": "Aquaguard",
+    "category": "RO Water Purifier",
+    "price": 16999,
+    "dealerPrice": 12239,
+    "features": [
+      "RO+UV+MTDS",
+      "7L tank",
+      "Active Copper Technology",
+      "Smart LED indicators",
+      "Auto shut-off"
+    ],
+    "warranty": "1 year comprehensive",
+    "imageUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/11/Reverse_Osmosis_System.jpg/960px-Reverse_Osmosis_System.jpg"
+  },
+  {
+    "id": "3",
+    "name": "Pureit Copper+ Mineral RO+UV+MF",
+    "brand": "Pureit",
+    "category": "RO Water Purifier",
+    "price": 14995,
+    "dealerPrice": 10796,
+    "features": [
+      "RO+UV+MF",
+      "Copper enrichment",
+      "8L storage",
+      "Eco Recovery Technology",
+      "Real-time TDS display"
+    ],
+    "warranty": "1 year",
+    "imageUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/44/Home_water_filters%2C_water_purifiers%2C_and_bottled_water_in_India.jpg/960px-Home_water_filters%2C_water_purifiers%2C_and_bottled_water_in_India.jpg"
+  },
+  {
+    "id": "4",
+    "name": "Havells Max RO+UV Water Purifier",
+    "brand": "Havells",
+    "category": "RO Water Purifier",
+    "price": 12999,
+    "dealerPrice": 9359,
+    "features": [
+      "RO+UV purification",
+      "8L storage",
+      "7-stage purification",
+      "Pre-filter included",
+      "Wall-mountable"
+    ],
+    "warranty": "1 year + 3 years free service",
+    "imageUrl": "https://images.unsplash.com/photo-1585771724684-38269d6639fd?w=600&fit=crop&q=80"
+  },
+  {
+    "id": "5",
+    "name": "Blue Star Excella RO+UV+UF",
+    "brand": "Blue Star",
+    "category": "RO Water Purifier",
+    "price": 15500,
+    "dealerPrice": 11160,
+    "features": [
+      "RO+UV+UF",
+      "8L tank capacity",
+      "Stainless steel tank",
+      "Smart alerts",
+      "Auto flush"
+    ],
+    "warranty": "1 year",
+    "imageUrl": "https://images.unsplash.com/photo-1556911220-e15b29be8c8f?w=600&fit=crop&q=80"
+  },
+  {
+    "id": "6",
+    "name": "AO Smith Z8 Hot+ Normal RO",
+    "brand": "AO Smith",
+    "category": "Hot & Cold Water Purifier",
+    "price": 29999,
+    "dealerPrice": 21599,
+    "features": [
+      "RO purification",
+      "Instant hot water",
+      "Side stream technology",
+      "SCMT technology",
+      "10L storage"
+    ],
+    "warranty": "1 year + extended warranty available",
+    "imageUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/42/BELE_Water_Purifier.jpg/960px-BELE_Water_Purifier.jpg"
+  },
+  {
+    "id": "7",
+    "name": "Livpure Bolt+ RO+UV+UF Water Purifier",
+    "brand": "Livpure",
+    "category": "RO Water Purifier",
+    "price": 10999,
+    "dealerPrice": 7919,
+    "features": [
+      "RO+UV+UF+Mineralizer",
+      "7L storage",
+      "Membrane life indicator",
+      "Child lock",
+      "Compact design"
+    ],
+    "warranty": "1 year",
+    "imageUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/11/Reverse_Osmosis_System.jpg/960px-Reverse_Osmosis_System.jpg"
+  },
+  {
+    "id": "8",
+    "name": "Whirlpool Purafresh RO+UV+SPUN",
+    "brand": "Whirlpool",
+    "category": "RO Water Purifier",
+    "price": 11500,
+    "dealerPrice": 8280,
+    "features": [
+      "RO+UV+SPUN filtration",
+      "10L storage",
+      "6-stage purification",
+      "Auto shut-off",
+      "LED indicator"
+    ],
+    "warranty": "1 year",
+    "imageUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/44/Home_water_filters%2C_water_purifiers%2C_and_bottled_water_in_India.jpg/960px-Home_water_filters%2C_water_purifiers%2C_and_bottled_water_in_India.jpg"
+  },
+  {
+    "id": "9",
+    "name": "Tata Swach Cristella Plus UV+UF",
+    "brand": "Tata Swach",
+    "category": "UV Water Purifier",
+    "price": 5999,
+    "dealerPrice": 4319,
+    "features": [
+      "UV+UF purification",
+      "6L storage",
+      "No electricity boost",
+      "Silver nano technology",
+      "Stain-resistant body"
+    ],
+    "warranty": "1 year",
+    "imageUrl": "https://images.unsplash.com/photo-1585771724684-38269d6639fd?w=600&fit=crop&q=80"
+  },
+  {
+    "id": "10",
+    "name": "Mi Smart Water Purifier RO+UV",
+    "brand": "Mi",
+    "category": "RO Water Purifier",
+    "price": 11999,
+    "dealerPrice": 8639,
+    "features": [
+      "RO+UV+UF+MF",
+      "7L storage",
+      "400 GPD high flux",
+      "Mi Home app control",
+      "Filter life indicator"
+    ],
+    "warranty": "1 year",
+    "imageUrl": "https://images.unsplash.com/photo-1556911220-e15b29be8c8f?w=600&fit=crop&q=80"
+  },
+  {
+    "id": "11",
+    "name": "Eureka Forbes Aquaguard Delight NXT",
+    "brand": "Aquaguard",
+    "category": "RO Water Purifier",
+    "price": 13999,
+    "dealerPrice": 10079,
+    "features": [
+      "RO+UV+MTDS",
+      "6.5L tank",
+      "Mineral Guard technology",
+      "Smart flow control",
+      "Auto on/off"
+    ],
+    "warranty": "1 year + free AMC first year",
+    "imageUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/42/BELE_Water_Purifier.jpg/960px-BELE_Water_Purifier.jpg"
+  },
+  {
+    "id": "12",
+    "name": "Kent Pearl RO+UV+UF Water Purifier",
+    "brand": "Kent",
+    "category": "RO Water Purifier",
+    "price": 14500,
+    "dealerPrice": 10440,
+    "features": [
+      "RO+UV+UF+TDS Control",
+      "8L storage",
+      "Multiple purification",
+      "Fully automatic",
+      "Wall mountable"
+    ],
+    "warranty": "1 year + 3 years free service",
+    "imageUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/11/Reverse_Osmosis_System.jpg/960px-Reverse_Osmosis_System.jpg"
+  },
+  {
+    "id": "13",
+    "name": "Faber Galaxy Pro RO+UV+UF+MAT",
+    "brand": "Faber",
+    "category": "RO Water Purifier",
+    "price": 13200,
+    "dealerPrice": 9504,
+    "features": [
+      "RO+UV+UF+MAT",
+      "9L storage",
+      "Pre-RO carbon filter",
+      "Post-carbon polisher",
+      "LED purification indicator"
+    ],
+    "warranty": "1 year",
+    "imageUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/44/Home_water_filters%2C_water_purifiers%2C_and_bottled_water_in_India.jpg/960px-Home_water_filters%2C_water_purifiers%2C_and_bottled_water_in_India.jpg"
+  },
+  {
+    "id": "14",
+    "name": "V-Guard Zenora RO+UV+UF Water Purifier",
+    "brand": "V-Guard",
+    "category": "RO Water Purifier",
+    "price": 10500,
+    "dealerPrice": 7560,
+    "features": [
+      "RO+UV+UF purification",
+      "7L storage",
+      "Food-grade plastic body",
+      "Auto flush function",
+      "Mineral cartridge"
+    ],
+    "warranty": "1 year",
+    "imageUrl": "https://images.unsplash.com/photo-1585771724684-38269d6639fd?w=600&fit=crop&q=80"
+  },
+  {
+    "id": "15",
+    "name": "Nasaka Cosmic 1.1 RO+UV+UF+ATDS",
+    "brand": "Nasaka",
+    "category": "RO Water Purifier",
+    "price": 9499,
+    "dealerPrice": 6839,
+    "features": [
+      "RO+UV+UF+ATDS",
+      "12L storage",
+      "8-stage purification",
+      "Booster pump included",
+      "Filter change alert"
+    ],
+    "warranty": "1 year",
+    "imageUrl": "https://images.unsplash.com/photo-1556911220-e15b29be8c8f?w=600&fit=crop&q=80"
+  },
+  {
+    "id": "16",
+    "name": "AquaSure Delight RO+UV+MTDS",
+    "brand": "AquaSure",
+    "category": "RO Water Purifier",
+    "price": 8999,
+    "dealerPrice": 6479,
+    "features": [
+      "RO+UV+MTDS",
+      "7L storage",
+      "Smart alerts",
+      "BPA-free food-grade plastic",
+      "Auto shut-off"
+    ],
+    "warranty": "1 year",
+    "imageUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/42/BELE_Water_Purifier.jpg/960px-BELE_Water_Purifier.jpg"
+  },
+  {
+    "id": "17",
+    "name": "Pureit Marvella RO+UV Slim",
+    "brand": "Pureit",
+    "category": "RO Water Purifier",
+    "price": 11499,
+    "dealerPrice": 8279,
+    "features": [
+      "RO+UV filtration",
+      "5.5L tank",
+      "Slim elegant design",
+      "7-stage purification",
+      "Advanced alert system"
+    ],
+    "warranty": "1 year",
+    "imageUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/11/Reverse_Osmosis_System.jpg/960px-Reverse_Osmosis_System.jpg"
+  },
+  {
+    "id": "18",
+    "name": "Luminous Aqua Optima RO Water Purifier",
+    "brand": "Luminous",
+    "category": "RO Water Purifier",
+    "price": 11000,
+    "dealerPrice": 7920,
+    "features": [
+      "RO+UV+UF filtration",
+      "9L storage",
+      "Mineral addition cartridge",
+      "7-stage purification",
+      "Smart indicator"
+    ],
+    "warranty": "1 year",
+    "imageUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/44/Home_water_filters%2C_water_purifiers%2C_and_bottled_water_in_India.jpg/960px-Home_water_filters%2C_water_purifiers%2C_and_bottled_water_in_India.jpg"
+  },
+  {
+    "id": "19",
+    "name": "Kent Ultra Storage UV Water Purifier",
+    "brand": "Kent",
+    "category": "UV Water Purifier",
+    "price": 7500,
+    "dealerPrice": 5400,
+    "features": [
+      "UV purification",
+      "11L storage",
+      "Gravity-based backup",
+      "SS tank",
+      "Filter life indicator"
+    ],
+    "warranty": "1 year + 3 years free service",
+    "imageUrl": "https://images.unsplash.com/photo-1585771724684-38269d6639fd?w=600&fit=crop&q=80"
+  },
+  {
+    "id": "20",
+    "name": "HUL Pureit Classic G2 Mineral RO+UV",
+    "brand": "Pureit",
+    "category": "RO Water Purifier",
+    "price": 10999,
+    "dealerPrice": 7919,
+    "features": [
+      "RO+UV+MF",
+      "6L storage",
+      "7-stage purification",
+      "Advanced alert system",
+      "No electricity gravity backup"
+    ],
+    "warranty": "1 year",
+    "imageUrl": "https://images.unsplash.com/photo-1556911220-e15b29be8c8f?w=600&fit=crop&q=80"
+  },
+  {
+    "id": "21",
+    "name": "AO Smith Z6 RO Water Purifier",
+    "brand": "AO Smith",
+    "category": "RO Water Purifier",
+    "price": 19999,
+    "dealerPrice": 14399,
+    "features": [
+      "RO purification",
+      "Green RO Technology",
+      "Side Stream Tech",
+      "SCMT Technology",
+      "8L storage"
+    ],
+    "warranty": "1 year",
+    "imageUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/42/BELE_Water_Purifier.jpg/960px-BELE_Water_Purifier.jpg"
+  },
+  {
+    "id": "22",
+    "name": "Moonbow Achelous RO+UV+UF Water Purifier",
+    "brand": "Moonbow",
+    "category": "RO Water Purifier",
+    "price": 12500,
+    "dealerPrice": 9000,
+    "features": [
+      "RO+UV+UF filtration",
+      "8L storage",
+      "9-stage purification",
+      "Stainless steel tank",
+      "Child lock"
+    ],
+    "warranty": "1 year",
+    "imageUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/11/Reverse_Osmosis_System.jpg/960px-Reverse_Osmosis_System.jpg"
+  },
+  {
+    "id": "23",
+    "name": "Hindware Elara RO+UV+UF Water Purifier",
+    "brand": "Hindware",
+    "category": "RO Water Purifier",
+    "price": 11500,
+    "dealerPrice": 8280,
+    "features": [
+      "RO+UV+UF filtration",
+      "9L storage",
+      "Pre-RO carbon filter",
+      "Post-carbon polisher",
+      "LED indicator"
+    ],
+    "warranty": "1 year",
+    "imageUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/44/Home_water_filters%2C_water_purifiers%2C_and_bottled_water_in_India.jpg/960px-Home_water_filters%2C_water_purifiers%2C_and_bottled_water_in_India.jpg"
+  },
+  {
+    "id": "24",
+    "name": "Konvio Neer Gold 1500 TDS RO Purifier",
+    "brand": "Konvio",
+    "category": "High TDS RO Water Purifier",
+    "price": 7999,
+    "dealerPrice": 5759,
+    "features": [
+      "Handles up to 1500 TDS",
+      "RO+UV+UF filtration",
+      "12L storage",
+      "80 GPH high flow",
+      "7-stage purification"
+    ],
+    "warranty": "1 year",
+    "imageUrl": "https://images.unsplash.com/photo-1585771724684-38269d6639fd?w=600&fit=crop&q=80"
+  },
+  {
+    "id": "25",
+    "name": "Aquaguard Geneus Hot+Cold+Normal RO",
+    "brand": "Aquaguard",
+    "category": "Hot & Cold Water Purifier",
+    "price": 27000,
+    "dealerPrice": 19440,
+    "features": [
+      "Hot, cold, ambient modes",
+      "RO+UV+MTDS",
+      "Active Copper Technology",
+      "8.5L storage",
+      "Child safety lock"
+    ],
+    "warranty": "1 year comprehensive",
+    "imageUrl": "https://images.unsplash.com/photo-1556911220-e15b29be8c8f?w=600&fit=crop&q=80"
+  },
+  {
+    "id": "26",
+    "name": "Blue Star Majesto RO+UV 8L",
+    "brand": "Blue Star",
+    "category": "RO Water Purifier",
+    "price": 13000,
+    "dealerPrice": 9360,
+    "features": [
+      "RO+UV filtration",
+      "8L capacity",
+      "Copper impregnated activated carbon filter",
+      "Smart flow sensor",
+      "Auto flush"
+    ],
+    "warranty": "1 year",
+    "imageUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/42/BELE_Water_Purifier.jpg/960px-BELE_Water_Purifier.jpg"
+  },
+  {
+    "id": "27",
+    "name": "Kent Prime TC RO+UV+UF",
+    "brand": "Kent",
+    "category": "Counter-Top RO Water Purifier",
+    "price": 15500,
+    "dealerPrice": 11160,
+    "features": [
+      "RO+UV+UF+TDS Control",
+      "8L storage",
+      "Counter-top design",
+      "Zero Water Wastage",
+      "Alert system"
+    ],
+    "warranty": "1 year + 3 years free service",
+    "imageUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/11/Reverse_Osmosis_System.jpg/960px-Reverse_Osmosis_System.jpg"
+  },
+  {
+    "id": "28",
+    "name": "iSpring RCC7AK 6-Stage Under Sink RO",
+    "brand": "iSpring",
+    "category": "Under Sink RO Water Purifier",
+    "price": 22000,
+    "dealerPrice": 15840,
+    "features": [
+      "6-stage RO filtration",
+      "Alkaline remineralization",
+      "4 GPD flow rate",
+      "50 GPD membrane",
+      "DIY installation"
+    ],
+    "warranty": "1 year",
+    "imageUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/44/Home_water_filters%2C_water_purifiers%2C_and_bottled_water_in_India.jpg/960px-Home_water_filters%2C_water_purifiers%2C_and_bottled_water_in_India.jpg"
+  },
+  {
+    "id": "29",
+    "name": "Tata Swach Viva Silver UV+UF",
+    "brand": "Tata Swach",
+    "category": "UV Water Purifier",
+    "price": 7200,
+    "dealerPrice": 5184,
+    "features": [
+      "UV+UF purification",
+      "6L storage",
+      "Silver nano technology",
+      "No RO membrane needed",
+      "Energy-efficient UV lamp"
+    ],
+    "warranty": "1 year",
+    "imageUrl": "https://images.unsplash.com/photo-1585771724684-38269d6639fd?w=600&fit=crop&q=80"
+  },
+  {
+    "id": "30",
+    "name": "Livpure Smart Touch RO+UV+UF",
+    "brand": "Livpure",
+    "category": "RO Water Purifier",
+    "price": 15000,
+    "dealerPrice": 10800,
+    "features": [
+      "RO+UV+UF+Mineralizer",
+      "8L storage",
+      "Touch control panel",
+      "IoT-enabled alerts",
+      "7-stage purification"
+    ],
+    "warranty": "1 year",
+    "imageUrl": "https://images.unsplash.com/photo-1556911220-e15b29be8c8f?w=600&fit=crop&q=80"
+  },
+  {
+    "id": "31",
+    "name": "Havells Digitouch RO+UV+UF",
+    "brand": "Havells",
+    "category": "RO Water Purifier",
+    "price": 16000,
+    "dealerPrice": 11520,
+    "features": [
+      "RO+UV+UF filtration",
+      "8L storage",
+      "Digital touch display",
+      "7-stage purification",
+      "Filter life indicator"
+    ],
+    "warranty": "1 year + 3 years free service",
+    "imageUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/42/BELE_Water_Purifier.jpg/960px-BELE_Water_Purifier.jpg"
+  },
+  {
+    "id": "32",
+    "name": "Pureit Advanced Pro Mineral RO+UV",
+    "brand": "Pureit",
+    "category": "RO Water Purifier",
+    "price": 13500,
+    "dealerPrice": 9720,
+    "features": [
+      "RO+UV+MF",
+      "7L storage",
+      "Eco Recovery Technology",
+      "Advanced Alert System",
+      "TDS display"
+    ],
+    "warranty": "1 year",
+    "imageUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/11/Reverse_Osmosis_System.jpg/960px-Reverse_Osmosis_System.jpg"
+  },
+  {
+    "id": "33",
+    "name": "Whirlpool Minerala RO+UV 10L",
+    "brand": "Whirlpool",
+    "category": "RO Water Purifier",
+    "price": 12500,
+    "dealerPrice": 9000,
+    "features": [
+      "RO+UV filtration",
+      "10L storage",
+      "Mineral cartridge",
+      "6-stage purification",
+      "Auto shut-off"
+    ],
+    "warranty": "1 year",
+    "imageUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/44/Home_water_filters%2C_water_purifiers%2C_and_bottled_water_in_India.jpg/960px-Home_water_filters%2C_water_purifiers%2C_and_bottled_water_in_India.jpg"
+  },
+  {
+    "id": "34",
+    "name": "Faber UFR 10L Gravity Water Purifier",
+    "brand": "Faber",
+    "category": "Gravity Water Purifier",
+    "price": 2499,
+    "dealerPrice": 1799,
+    "features": [
+      "No electricity required",
+      "10L capacity",
+      "UF + carbon filtration",
+      "9000L filter life",
+      "Portable design"
+    ],
+    "warranty": "1 year",
+    "imageUrl": "https://images.unsplash.com/photo-1585771724684-38269d6639fd?w=600&fit=crop&q=80"
+  },
+  {
+    "id": "35",
+    "name": "Aquaguard Marvel NXT RO+UV+UF",
+    "brand": "Aquaguard",
+    "category": "RO Water Purifier",
+    "price": 15500,
+    "dealerPrice": 11160,
+    "features": [
+      "RO+UV+UF+MTDS",
+      "7L tank",
+      "Active Copper Technology",
+      "Food safety standard",
+      "Smart alerts"
+    ],
+    "warranty": "1 year comprehensive",
+    "imageUrl": "https://images.unsplash.com/photo-1556911220-e15b29be8c8f?w=600&fit=crop&q=80"
+  },
+  {
+    "id": "36",
+    "name": "Kent Ultra Wall-Mountable UV Purifier",
+    "brand": "Kent",
+    "category": "UV Water Purifier",
+    "price": 6500,
+    "dealerPrice": 4680,
+    "features": [
+      "UV purification",
+      "Wall mountable",
+      "5.5L storage",
+      "Auto shut-off",
+      "LED power indicator"
+    ],
+    "warranty": "1 year + 3 years free service",
+    "imageUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/42/BELE_Water_Purifier.jpg/960px-BELE_Water_Purifier.jpg"
+  },
+  {
+    "id": "37",
+    "name": "AO Smith X4 Plus RO Water Purifier",
+    "brand": "AO Smith",
+    "category": "RO Water Purifier",
+    "price": 16500,
+    "dealerPrice": 11880,
+    "features": [
+      "RO purification",
+      "SAM filtration technology",
+      "Stainless steel storage",
+      "8L capacity",
+      "Min-Max TDS alert"
+    ],
+    "warranty": "1 year",
+    "imageUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/11/Reverse_Osmosis_System.jpg/960px-Reverse_Osmosis_System.jpg"
+  },
+  {
+    "id": "38",
+    "name": "Aquaguard Sure Delight NXT RO+UV",
+    "brand": "Aquaguard",
+    "category": "RO Water Purifier",
+    "price": 11000,
+    "dealerPrice": 7920,
+    "features": [
+      "RO+UV filtration",
+      "7L storage",
+      "Smart flow control",
+      "BPA-free body",
+      "Energy efficient"
+    ],
+    "warranty": "1 year",
+    "imageUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/44/Home_water_filters%2C_water_purifiers%2C_and_bottled_water_in_India.jpg/960px-Home_water_filters%2C_water_purifiers%2C_and_bottled_water_in_India.jpg"
+  },
+  {
+    "id": "39",
+    "name": "Nasaka Tulip T3 RO+UV+UF+Mineralizer",
+    "brand": "Nasaka",
+    "category": "RO Water Purifier",
+    "price": 10500,
+    "dealerPrice": 7560,
+    "features": [
+      "RO+UV+UF+Mineralizer",
+      "10L storage",
+      "Stainless steel tank",
+      "Filter life indicator",
+      "High pressure pump"
+    ],
+    "warranty": "1 year",
+    "imageUrl": "https://images.unsplash.com/photo-1585771724684-38269d6639fd?w=600&fit=crop&q=80"
+  },
+  {
+    "id": "40",
+    "name": "Luminous Bright RO+UV Slim",
+    "brand": "Luminous",
+    "category": "RO Water Purifier",
+    "price": 9500,
+    "dealerPrice": 6840,
+    "features": [
+      "RO+UV filtration",
+      "7L storage",
+      "Slim compact body",
+      "5-stage purification",
+      "Auto shut-off"
+    ],
+    "warranty": "1 year",
+    "imageUrl": "https://images.unsplash.com/photo-1556911220-e15b29be8c8f?w=600&fit=crop&q=80"
+  },
+  {
+    "id": "41",
+    "name": "Hindware Ondeo Slim RO+UV",
+    "brand": "Hindware",
+    "category": "RO Water Purifier",
+    "price": 10200,
+    "dealerPrice": 7344,
+    "features": [
+      "RO+UV filtration",
+      "8L storage",
+      "Slim profile design",
+      "Pre-filter",
+      "Auto shut-off"
+    ],
+    "warranty": "1 year",
+    "imageUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/42/BELE_Water_Purifier.jpg/960px-BELE_Water_Purifier.jpg"
+  },
+  {
+    "id": "42",
+    "name": "Moonbow Mira RO+UV+UF Water Purifier",
+    "brand": "Moonbow",
+    "category": "RO Water Purifier",
+    "price": 10800,
+    "dealerPrice": 7776,
+    "features": [
+      "RO+UV+UF filtration",
+      "7L storage",
+      "Mineralizer cartridge",
+      "5-stage purification",
+      "Filter alert"
+    ],
+    "warranty": "1 year",
+    "imageUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/11/Reverse_Osmosis_System.jpg/960px-Reverse_Osmosis_System.jpg"
+  },
+  {
+    "id": "43",
+    "name": "Tata Swach Shakti NXT Gravity Purifier",
+    "brand": "Tata Swach",
+    "category": "Gravity Water Purifier",
+    "price": 1799,
+    "dealerPrice": 1295,
+    "features": [
+      "No electricity needed",
+      "23L total capacity",
+      "Silver Nano Technology",
+      "2500L filter life",
+      "Portable and easy to maintain"
+    ],
+    "warranty": "6 months",
+    "imageUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/44/Home_water_filters%2C_water_purifiers%2C_and_bottled_water_in_India.jpg/960px-Home_water_filters%2C_water_purifiers%2C_and_bottled_water_in_India.jpg"
+  },
+  {
+    "id": "44",
+    "name": "Mi Smart RO Tankless Purifier",
+    "brand": "Mi",
+    "category": "Tankless RO Water Purifier",
+    "price": 14999,
+    "dealerPrice": 10799,
+    "features": [
+      "Tankless design",
+      "400 GPD membrane",
+      "1:1 pure to drain ratio",
+      "Mi Home App control",
+      "Real-time TDS monitoring"
+    ],
+    "warranty": "1 year",
+    "imageUrl": "https://images.unsplash.com/photo-1585771724684-38269d6639fd?w=600&fit=crop&q=80"
+  },
+  {
+    "id": "45",
+    "name": "V-Guard Zenora Plus RO+UV+UF+Mineral",
+    "brand": "V-Guard",
+    "category": "RO Water Purifier",
+    "price": 12000,
+    "dealerPrice": 8640,
+    "features": [
+      "RO+UV+UF+Mineral",
+      "8L storage",
+      "9-stage purification",
+      "High TDS compatibility",
+      "Food-grade body"
+    ],
+    "warranty": "1 year",
+    "imageUrl": "https://images.unsplash.com/photo-1556911220-e15b29be8c8f?w=600&fit=crop&q=80"
+  },
+  {
+    "id": "46",
+    "name": "Pureit Eco Water Saver Mineral RO",
+    "brand": "Pureit",
+    "category": "RO Water Purifier",
+    "price": 16500,
+    "dealerPrice": 11880,
+    "features": [
+      "RO+UV+MF",
+      "10L storage",
+      "Saves 60% water vs standard RO",
+      "Eco Recovery Technology",
+      "Real-time TDS monitoring"
+    ],
+    "warranty": "1 year",
+    "imageUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/42/BELE_Water_Purifier.jpg/960px-BELE_Water_Purifier.jpg"
+  },
+  {
+    "id": "47",
+    "name": "Blue Star Stella RO+UV 8L",
+    "brand": "Blue Star",
+    "category": "RO Water Purifier",
+    "price": 11800,
+    "dealerPrice": 8496,
+    "features": [
+      "RO+UV filtration",
+      "8L storage",
+      "Stainless steel tank",
+      "Energy saving mode",
+      "Smart LED indicator"
+    ],
+    "warranty": "1 year",
+    "imageUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/11/Reverse_Osmosis_System.jpg/960px-Reverse_Osmosis_System.jpg"
+  },
+  {
+    "id": "48",
+    "name": "Havells Pro RO+UV+UF Water Purifier",
+    "brand": "Havells",
+    "category": "RO Water Purifier",
+    "price": 14000,
+    "dealerPrice": 10080,
+    "features": [
+      "RO+UV+UF filtration",
+      "8L storage",
+      "8-stage purification",
+      "Advanced mineralizer",
+      "Wall-mountable"
+    ],
+    "warranty": "1 year + 3 years free service",
+    "imageUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/44/Home_water_filters%2C_water_purifiers%2C_and_bottled_water_in_India.jpg/960px-Home_water_filters%2C_water_purifiers%2C_and_bottled_water_in_India.jpg"
+  },
+  {
+    "id": "49",
+    "name": "Livpure Envy Plus RO+UV+UF",
+    "brand": "Livpure",
+    "category": "RO Water Purifier",
+    "price": 13000,
+    "dealerPrice": 9360,
+    "features": [
+      "RO+UV+UF filtration",
+      "8L storage",
+      "Biosafe membrane",
+      "Advanced alert system",
+      "High water recovery"
+    ],
+    "warranty": "1 year",
+    "imageUrl": "https://images.unsplash.com/photo-1585771724684-38269d6639fd?w=600&fit=crop&q=80"
+  },
+  {
+    "id": "50",
+    "name": "Kent Grand RO+UV+UF Water Purifier",
+    "brand": "Kent",
+    "category": "RO Water Purifier",
+    "price": 16000,
+    "dealerPrice": 11520,
+    "features": [
+      "RO+UV+UF+TDS Control",
+      "9L storage",
+      "In-tank UV disinfection",
+      "Fully automatic operation",
+      "Wall mountable"
+    ],
+    "warranty": "1 year + 3 years free service",
+    "imageUrl": "https://images.unsplash.com/photo-1556911220-e15b29be8c8f?w=600&fit=crop&q=80"
+  },
+  {
+    "id": "51",
+    "name": "Aquaguard Superb NXT RO+UV",
+    "brand": "Aquaguard",
+    "category": "RO Water Purifier",
+    "price": 12000,
+    "dealerPrice": 8640,
+    "features": [
+      "RO+UV filtration",
+      "6.5L storage",
+      "Smart alerts",
+      "Mineral Guard Technology",
+      "Energy efficient pump"
+    ],
+    "warranty": "1 year comprehensive",
+    "imageUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/42/BELE_Water_Purifier.jpg/960px-BELE_Water_Purifier.jpg"
+  },
+  {
+    "id": "52",
+    "name": "AO Smith X2 Plus 5L RO Purifier",
+    "brand": "AO Smith",
+    "category": "RO Water Purifier",
+    "price": 12999,
+    "dealerPrice": 9359,
+    "features": [
+      "RO purification",
+      "5L stainless steel storage",
+      "SAM filtration",
+      "SCMT technology",
+      "High pressure pump"
+    ],
+    "warranty": "1 year",
+    "imageUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/11/Reverse_Osmosis_System.jpg/960px-Reverse_Osmosis_System.jpg"
+  },
+  {
+    "id": "53",
+    "name": "Faber Imperial Plus RO+UV+UF",
+    "brand": "Faber",
+    "category": "RO Water Purifier",
+    "price": 14500,
+    "dealerPrice": 10440,
+    "features": [
+      "RO+UV+UF+MAT",
+      "9L storage",
+      "Advanced mineralizer",
+      "Auto filter flush",
+      "Smart LED display"
+    ],
+    "warranty": "1 year",
+    "imageUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/44/Home_water_filters%2C_water_purifiers%2C_and_bottled_water_in_India.jpg/960px-Home_water_filters%2C_water_purifiers%2C_and_bottled_water_in_India.jpg"
+  },
+  {
+    "id": "54",
+    "name": "Konvio Premium Commercial RO 25LPH",
+    "brand": "Konvio",
+    "category": "Commercial RO Water Purifier",
+    "price": 15000,
+    "dealerPrice": 10800,
+    "features": [
+      "25 LPH flow rate",
+      "Handles 2000+ TDS",
+      "SS pressure vessel",
+      "Automatic operation",
+      "Suitable for offices"
+    ],
+    "warranty": "1 year",
+    "imageUrl": "https://images.unsplash.com/photo-1585771724684-38269d6639fd?w=600&fit=crop&q=80"
+  },
+  {
+    "id": "55",
+    "name": "Kent GOLD+ Gravity-based Purifier",
+    "brand": "Kent",
+    "category": "Gravity Water Purifier",
+    "price": 1500,
+    "dealerPrice": 1080,
+    "features": [
+      "No electricity required",
+      "20L total capacity",
+      "UF + activated carbon",
+      "Portable design",
+      "15000L filter life"
+    ],
+    "warranty": "6 months",
+    "imageUrl": "https://images.unsplash.com/photo-1556911220-e15b29be8c8f?w=600&fit=crop&q=80"
+  }
+]

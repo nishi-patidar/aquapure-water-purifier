@@ -1,0 +1,378 @@
+{
+  "name": "AquaPure Daily Instagram Automation",
+  "nodes": [
+    {
+      "parameters": {
+        "rule": {
+          "interval": [
+            {
+              "field": "hours",
+              "hoursInterval": 24
+            }
+          ]
+        },
+        "options": {
+          "timezone": "Asia/Kolkata"
+        }
+      },
+      "id": "node-schedule-trigger",
+      "name": "Schedule Trigger",
+      "type": "n8n-nodes-base.scheduleTrigger",
+      "typeVersion": 1.1,
+      "position": [100, 300],
+      "notes": "Triggers every day at 9:00 AM IST"
+    },
+    {
+      "parameters": {
+        "jsCode": "// Get today's product using day-of-year rotation\nconst products = [\n  { id: '1', name: 'Kent Grand Star RO Water Purifier', brand: 'Kent', category: 'RO Water Purifier', price: 18500, dealerPrice: 13320, features: ['RO+UV+UF+TDS Control', '9L storage tank', 'Zero Water Wastage', 'In-tank UV disinfection', 'Fully automatic'], warranty: '1 year + 3 years free service' },\n  { id: '2', name: 'Aquaguard Enhance RO+UV+MTDS', brand: 'Aquaguard', category: 'RO Water Purifier', price: 16999, dealerPrice: 12239, features: ['RO+UV+MTDS', '7L tank', 'Active Copper Technology', 'Smart LED indicators', 'Auto shut-off'], warranty: '1 year comprehensive' },\n  { id: '3', name: 'Pureit Copper+ Mineral RO+UV+MF', brand: 'Pureit', category: 'RO Water Purifier', price: 14995, dealerPrice: 10796, features: ['RO+UV+MF', 'Copper enrichment', '8L storage', 'Eco Recovery Technology', 'Real-time TDS display'], warranty: '1 year' },\n  { id: '4', name: 'Havells Max RO+UV Water Purifier', brand: 'Havells', category: 'RO Water Purifier', price: 12999, dealerPrice: 9359, features: ['RO+UV purification', '8L storage', '7-stage purification', 'Pre-filter included', 'Wall-mountable'], warranty: '1 year + 3 years free service' },\n  { id: '5', name: 'Blue Star Excella RO+UV+UF', brand: 'Blue Star', category: 'RO Water Purifier', price: 15500, dealerPrice: 11160, features: ['RO+UV+UF', '8L tank capacity', 'Stainless steel tank', 'Smart alerts', 'Auto flush'], warranty: '1 year' }\n];\n\nconst now = new Date();\nconst start = new Date(now.getFullYear(), 0, 0);\nconst dayOfYear = Math.floor((now - start) / 86400000);\nconst product = products[dayOfYear % products.length];\n\nreturn [{ json: product }];"
+      },
+      "id": "node-get-product",
+      "name": "Get Today's Product",
+      "type": "n8n-nodes-base.code",
+      "typeVersion": 2,
+      "position": [320, 300]
+    },
+    {
+      "parameters": {
+        "method": "POST",
+        "url": "https://api-inference.huggingface.co/models/black-forest-labs/FLUX.1-schnell",
+        "authentication": "genericCredentialType",
+        "genericAuthType": "httpHeaderAuth",
+        "sendHeaders": true,
+        "headerParameters": {
+          "parameters": [
+            {
+              "name": "Content-Type",
+              "value": "application/json"
+            }
+          ]
+        },
+        "sendBody": true,
+        "bodyParameters": {
+          "parameters": [
+            {
+              "name": "inputs",
+              "value": "=Professional studio product photography of {{ $json.name }}, {{ $json.category }} water purifier by {{ $json.brand }}. Clean white background, soft diffused studio lighting, photorealistic, ultra high resolution, commercial product photo, perfectly centered, modern minimalist style"
+            },
+            {
+              "name": "parameters",
+              "value": "={ \"width\": 1024, \"height\": 1024, \"num_inference_steps\": 4 }"
+            }
+          ]
+        },
+        "options": {
+          "response": {
+            "response": {
+              "responseFormat": "file"
+            }
+          },
+          "timeout": 120000
+        }
+      },
+      "id": "node-generate-image",
+      "name": "Generate AI Image (HuggingFace)",
+      "type": "n8n-nodes-base.httpRequest",
+      "typeVersion": 4.1,
+      "position": [540, 300],
+      "credentials": {
+        "httpHeaderAuth": {
+          "id": "hf-credentials",
+          "name": "HuggingFace API"
+        }
+      }
+    },
+    {
+      "parameters": {
+        "method": "POST",
+        "url": "=https://api.cloudinary.com/v1_1/{{ $env.CLOUDINARY_CLOUD_NAME }}/image/upload",
+        "sendBody": true,
+        "contentType": "multipart-form-data",
+        "bodyParameters": {
+          "parameters": [
+            {
+              "parameterType": "formBinaryData",
+              "name": "file",
+              "inputDataFieldName": "data"
+            },
+            {
+              "name": "upload_preset",
+              "value": "aquapure-automation"
+            },
+            {
+              "name": "api_key",
+              "value": "={{ $env.CLOUDINARY_API_KEY }}"
+            },
+            {
+              "name": "folder",
+              "value": "aquapure-automation"
+            }
+          ]
+        },
+        "options": {}
+      },
+      "id": "node-upload-cloudinary",
+      "name": "Upload to Cloudinary",
+      "type": "n8n-nodes-base.httpRequest",
+      "typeVersion": 4.1,
+      "position": [760, 300]
+    },
+    {
+      "parameters": {
+        "method": "POST",
+        "url": "https://api.groq.com/openai/v1/chat/completions",
+        "authentication": "genericCredentialType",
+        "genericAuthType": "httpHeaderAuth",
+        "sendBody": true,
+        "bodyParameters": {
+          "parameters": [
+            {
+              "name": "model",
+              "value": "llama-3.3-70b-versatile"
+            },
+            {
+              "name": "messages",
+              "value": "=[{\"role\":\"user\",\"content\":\"You are a social media expert for AquaPure water purifier brand. Create an engaging Instagram post for: Product: {{ $('Get Today\\'s Product').item.json.name }}, Brand: {{ $('Get Today\\'s Product').item.json.brand }}, Price: ₹{{ $('Get Today\\'s Product').item.json.price }}. Write 3-4 sentences + 20 hashtags. Return ONLY JSON: {\\\"caption\\\":\\\"...\\\",\\\"hashtags\\\":[...]}\"}]"
+            },
+            {
+              "name": "temperature",
+              "value": "0.8"
+            },
+            {
+              "name": "max_tokens",
+              "value": "1024"
+            }
+          ]
+        },
+        "options": {}
+      },
+      "id": "node-generate-caption",
+      "name": "Generate Caption (Groq)",
+      "type": "n8n-nodes-base.httpRequest",
+      "typeVersion": 4.1,
+      "position": [980, 300],
+      "credentials": {
+        "httpHeaderAuth": {
+          "id": "groq-credentials",
+          "name": "Groq API"
+        }
+      }
+    },
+    {
+      "parameters": {
+        "jsCode": "// Parse Groq response and build full caption\nconst groqResponse = $('Generate Caption (Groq)').item.json;\nconst rawContent = groqResponse.choices[0].message.content.trim();\n\nlet caption, hashtags;\ntry {\n  const jsonMatch = rawContent.match(/\\{[\\s\\S]*\\}/);\n  const parsed = JSON.parse(jsonMatch[0]);\n  caption = parsed.caption;\n  hashtags = parsed.hashtags.map(h => h.startsWith('#') ? h : '#' + h);\n} catch(e) {\n  caption = rawContent.substring(0, 300);\n  hashtags = ['#AquaPure', '#WaterPurifier', '#CleanWater', '#HealthyLiving', '#PureWater'];\n}\n\nconst imageUrl = $('Upload to Cloudinary').item.json.secure_url;\nconst product = $('Get Today\\'s Product').item.json;\nconst fullCaption = caption + '\\n\\n' + hashtags.join(' ');\n\nreturn [{ json: { caption, hashtags, fullCaption, imageUrl, product } }];"
+      },
+      "id": "node-format-caption",
+      "name": "Format Caption + Hashtags",
+      "type": "n8n-nodes-base.code",
+      "typeVersion": 2,
+      "position": [1200, 300]
+    },
+    {
+      "parameters": {
+        "method": "POST",
+        "url": "=https://graph.facebook.com/v19.0/{{ $env.INSTAGRAM_USER_ID }}/media",
+        "sendQuery": true,
+        "queryParameters": {
+          "parameters": [
+            {
+              "name": "image_url",
+              "value": "={{ $json.imageUrl }}"
+            },
+            {
+              "name": "caption",
+              "value": "={{ $json.fullCaption }}"
+            },
+            {
+              "name": "access_token",
+              "value": "={{ $env.META_ACCESS_TOKEN }}"
+            }
+          ]
+        },
+        "options": {}
+      },
+      "id": "node-ig-create-container",
+      "name": "Instagram: Create Media Container",
+      "type": "n8n-nodes-base.httpRequest",
+      "typeVersion": 4.1,
+      "position": [1420, 300]
+    },
+    {
+      "parameters": {
+        "amount": 10,
+        "unit": "seconds"
+      },
+      "id": "node-wait",
+      "name": "Wait 10s (Instagram Processing)",
+      "type": "n8n-nodes-base.wait",
+      "typeVersion": 1.1,
+      "position": [1640, 300]
+    },
+    {
+      "parameters": {
+        "method": "POST",
+        "url": "=https://graph.facebook.com/v19.0/{{ $env.INSTAGRAM_USER_ID }}/media_publish",
+        "sendQuery": true,
+        "queryParameters": {
+          "parameters": [
+            {
+              "name": "creation_id",
+              "value": "={{ $('Instagram: Create Media Container').item.json.id }}"
+            },
+            {
+              "name": "access_token",
+              "value": "={{ $env.META_ACCESS_TOKEN }}"
+            }
+          ]
+        },
+        "options": {}
+      },
+      "id": "node-ig-publish",
+      "name": "Instagram: Publish Post",
+      "type": "n8n-nodes-base.httpRequest",
+      "typeVersion": 4.1,
+      "position": [1860, 300]
+    },
+    {
+      "parameters": {
+        "conditions": {
+          "options": {
+            "caseSensitive": true,
+            "leftValue": "",
+            "typeValidation": "strict"
+          },
+          "conditions": [
+            {
+              "id": "waha-check",
+              "leftValue": "={{ $env.WAHA_URL }}",
+              "rightValue": "",
+              "operator": {
+                "type": "string",
+                "operation": "isNotEmpty"
+              }
+            }
+          ],
+          "combinator": "and"
+        },
+        "options": {}
+      },
+      "id": "node-check-waha",
+      "name": "WAHA Enabled?",
+      "type": "n8n-nodes-base.if",
+      "typeVersion": 2,
+      "position": [2080, 300]
+    },
+    {
+      "parameters": {
+        "method": "POST",
+        "url": "={{ $env.WAHA_URL }}/api/{{ $env.WAHA_SESSION || 'default' }}/status/image",
+        "sendBody": true,
+        "bodyParameters": {
+          "parameters": [
+            {
+              "name": "file",
+              "value": "={ \"url\": \"{{ $('Format Caption + Hashtags').item.json.imageUrl }}\" }"
+            },
+            {
+              "name": "caption",
+              "value": "={{ $('Format Caption + Hashtags').item.json.caption }}"
+            },
+            {
+              "name": "contacts",
+              "value": "=[\"status@broadcast\"]"
+            }
+          ]
+        },
+        "options": {}
+      },
+      "id": "node-waha-post",
+      "name": "Post to WhatsApp Status (WAHA)",
+      "type": "n8n-nodes-base.httpRequest",
+      "typeVersion": 4.1,
+      "position": [2300, 200]
+    },
+    {
+      "parameters": {
+        "jsCode": "const product = $('Get Today\\'s Product').item.json;\nconst igPost = $('Instagram: Publish Post').item.json;\nconst caption = $('Format Caption + Hashtags').item.json;\n\nconsole.log('='.repeat(50));\nconsole.log('✅ AquaPure Daily Automation COMPLETE');\nconsole.log('Product:', product.name);\nconsole.log('Price: ₹' + product.price.toLocaleString('en-IN'));\nconsole.log('Instagram Post ID:', igPost.id);\nconsole.log('Image URL:', caption.imageUrl);\nconsole.log('Hashtag count:', caption.hashtags.length);\nconsole.log('='.repeat(50));\n\nreturn [{ json: {\n  success: true,\n  product: product.name,\n  price: product.price,\n  igPostId: igPost.id,\n  imageUrl: caption.imageUrl,\n  hashtagCount: caption.hashtags.length,\n  timestamp: new Date().toISOString()\n}}];"
+      },
+      "id": "node-summary",
+      "name": "Log Summary",
+      "type": "n8n-nodes-base.code",
+      "typeVersion": 2,
+      "position": [2520, 300]
+    }
+  ],
+  "connections": {
+    "Schedule Trigger": {
+      "main": [
+        [{ "node": "Get Today's Product", "type": "main", "index": 0 }]
+      ]
+    },
+    "Get Today's Product": {
+      "main": [
+        [{ "node": "Generate AI Image (HuggingFace)", "type": "main", "index": 0 }]
+      ]
+    },
+    "Generate AI Image (HuggingFace)": {
+      "main": [
+        [{ "node": "Upload to Cloudinary", "type": "main", "index": 0 }]
+      ]
+    },
+    "Upload to Cloudinary": {
+      "main": [
+        [{ "node": "Generate Caption (Groq)", "type": "main", "index": 0 }]
+      ]
+    },
+    "Generate Caption (Groq)": {
+      "main": [
+        [{ "node": "Format Caption + Hashtags", "type": "main", "index": 0 }]
+      ]
+    },
+    "Format Caption + Hashtags": {
+      "main": [
+        [{ "node": "Instagram: Create Media Container", "type": "main", "index": 0 }]
+      ]
+    },
+    "Instagram: Create Media Container": {
+      "main": [
+        [{ "node": "Wait 10s (Instagram Processing)", "type": "main", "index": 0 }]
+      ]
+    },
+    "Wait 10s (Instagram Processing)": {
+      "main": [
+        [{ "node": "Instagram: Publish Post", "type": "main", "index": 0 }]
+      ]
+    },
+    "Instagram: Publish Post": {
+      "main": [
+        [{ "node": "WAHA Enabled?", "type": "main", "index": 0 }]
+      ]
+    },
+    "WAHA Enabled?": {
+      "main": [
+        [{ "node": "Post to WhatsApp Status (WAHA)", "type": "main", "index": 0 }],
+        [{ "node": "Log Summary", "type": "main", "index": 0 }]
+      ]
+    },
+    "Post to WhatsApp Status (WAHA)": {
+      "main": [
+        [{ "node": "Log Summary", "type": "main", "index": 0 }]
+      ]
+    }
+  },
+  "pinData": {},
+  "settings": {
+    "executionOrder": "v1",
+    "saveManualExecutions": true,
+    "callerPolicy": "workflowsFromSameOwner",
+    "errorWorkflow": "",
+    "timezone": "Asia/Kolkata"
+  },
+  "staticData": null,
+  "tags": [
+    { "createdAt": "2024-01-01T00:00:00.000Z", "updatedAt": "2024-01-01T00:00:00.000Z", "id": "tag-aquapure", "name": "aquapure" },
+    { "createdAt": "2024-01-01T00:00:00.000Z", "updatedAt": "2024-01-01T00:00:00.000Z", "id": "tag-automation", "name": "automation" }
+  ],
+  "triggerCount": 0,
+  "updatedAt": "2024-01-01T00:00:00.000Z",
+  "versionId": "1"
+}

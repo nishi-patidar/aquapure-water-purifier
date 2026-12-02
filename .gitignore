@@ -1,0 +1,32 @@
+# Dependencies
+**/node_modules/
+
+# Environment & Secrets
+.env
+.env.*
+!.env.example
+
+# Build outputs & caches
+**/.next/
+**/.expo/
+**/.expo-export-test/
+**/dist/
+**/build/
+**/*.tsbuildinfo
+
+# Native prebuild folders (generated cleanly during CI / EAS build)
+mobile-app/android/
+mobile-app/ios/
+
+# Media recordings & compiled binaries (host on Google Drive / Releases)
+**/*.mp4
+**/*.apk
+**/*.aab
+**/*.jks
+**/*.keystore
+
+# OS / IDE
+.DS_Store
+Thumbs.db
+*.log
+npm-debug.log*

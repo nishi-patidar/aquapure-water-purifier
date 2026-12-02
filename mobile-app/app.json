@@ -1,0 +1,34 @@
+{
+  "expo": {
+    "name": "AquaPure",
+    "slug": "aquapure",
+    "version": "1.0.0",
+    "orientation": "portrait",
+    "scheme": "aquapure",
+    "userInterfaceStyle": "light",
+    "ios": {
+      "supportsTablet": true,
+      "bundleIdentifier": "com.aquapure.app"
+    },
+    "android": {
+      "package": "com.aquapure.app",
+      "permissions": [
+        "ACCESS_FINE_LOCATION",
+        "ACCESS_COARSE_LOCATION",
+        "RECEIVE_BOOT_COMPLETED",
+        "VIBRATE",
+        "INTERNET"
+      ]
+    },
+    "web": {
+      "bundler": "metro"
+    },
+    "plugins": [
+      "expo-router",
+      "expo-notifications"
+    ],
+    "experiments": {
+      "typedRoutes": true
+    }
+  }
+}
