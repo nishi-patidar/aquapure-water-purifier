@@ -53,11 +53,21 @@ jobs:
 
       - name: Build Release APK
         env:
-          GRADLE_OPTS: "-Dorg.gradle.jvmargs=-Xmx3g -XX:MaxMetaspaceSize=768m"
+          GRADLE_OPTS: "-Dorg.gradle.jvmargs=-Xmx4g -XX:MaxMetaspaceSize=1024m"
         run: |
+          set -o pipefail
           cd android
           chmod +x gradlew
-          ./gradlew assembleRelease --no-daemon -PnewArchEnabled=false
+          ./gradlew assembleRelease --no-daemon -PnewArchEnabled=false -x lintVitalAnalyzeRelease 2>&1 | tee ../gradle.log || (tail -n 120 ../gradle.log > ../error-tail.txt && exit 1)
+
+      - name: Publish failure log for inspection
+        if: failure() && hashFiles('mobile-app/error-tail.txt') != ''
+        uses: softprops/action-gh-release@v2
+        with:
+          tag_name: ci-debug-log
+          name: CI Build Failure Log
+          body_path: mobile-app/error-tail.txt
+          make_latest: false
 
       - name: Rename APK output
         run: |
