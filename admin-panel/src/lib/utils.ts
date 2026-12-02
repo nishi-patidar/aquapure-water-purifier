@@ -14,19 +14,25 @@ export function formatCurrency(amount: number): string {
   }).format(amount);
 }
 
-export function formatDate(date: Date | string | number): string {
-  const d = typeof date === 'string' || typeof date === 'number' ? new Date(date) : date;
-  return format(d, 'dd MMM yyyy');
+type DateInput = Date | string | number | { toDate: () => Date };
+
+function toDateValue(date: DateInput): Date {
+  if (date instanceof Date) return date;
+  if (typeof date === 'string' || typeof date === 'number') return new Date(date);
+  if (date && typeof date.toDate === 'function') return date.toDate();
+  return new Date();
 }
 
-export function formatDateTime(date: Date | string | number): string {
-  const d = typeof date === 'string' || typeof date === 'number' ? new Date(date) : date;
-  return format(d, 'dd MMM yyyy, hh:mm a');
+export function formatDate(date: DateInput): string {
+  return format(toDateValue(date), 'dd MMM yyyy');
 }
 
-export function timeAgo(date: Date | string | number): string {
-  const d = typeof date === 'string' || typeof date === 'number' ? new Date(date) : date;
-  return formatDistanceToNow(d, { addSuffix: true });
+export function formatDateTime(date: DateInput): string {
+  return format(toDateValue(date), 'dd MMM yyyy, hh:mm a');
+}
+
+export function timeAgo(date: DateInput): string {
+  return formatDistanceToNow(toDateValue(date), { addSuffix: true });
 }
 
 export function truncate(str: string, length: number): string {
